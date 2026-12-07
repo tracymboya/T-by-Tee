@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Habits & Goals | T by Tee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            T<span>.</span>
+            <small>BY TEE</small>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="habits.html" class="active">Habits</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="sobriety.html">Sobriety</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <div class="nav-icon">
+            <i class='bx bx-moon'></i>
+        </div>
+
+    </header>
+
+
+    <main class="page-container">
+
+        <!-- PAGE INTRO -->
+        <section class="page-intro">
+
+            <span class="eyebrow">
+                <i class='bx bx-target-lock'></i>
+                PERSONAL DEVELOPMENT
+            </span>
+
+            <h1>
+                Build better days<span>.</span>
+            </h1>
+
+            <p>
+                Progress isn't always loud. Sometimes it's just
+                showing up for yourself every day.
+            </p>
+
+        </section>
+
+
+        <section class="habit-welcome">
+
+            <div>
+                <span class="muted-label">YOUR DAILY SPACE</span>
+                <h2>One day at a time.</h2>
+                <p id="currentDate">Your daily progress starts here.</p>
+            </div>
+
+            <div class="welcome-icon">
+                <i class='bx bx-sun'></i>
+            </div>
+
+        </section>
+
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class='bx bx-flame'></i>
+                </div>
+
+                <span>Current streak</span>
+
+                <h2>
+                    <span id="currentStreak">0</span>
+                    <small>days</small>
+                </h2>
+
+                <p>Consecutive completed days</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class='bx bx-trophy'></i>
+                </div>
+
+                <span>Longest streak</span>
+
+                <h2>
+                    <span id="longestStreak">0</span>
+                    <small>days</small>
+                </h2>
+
+                <p>My personal record</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class='bx bx-check-circle'></i>
+                </div>
+
+                <span>Completed today</span>
+
+                <h2>
+                    <span id="completedCount">0</span>
+                    <small>habits</small>
+                </h2>
+
+                <p>Keep going!</p>
+
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+
+            <div class="section-heading">
+                <div>
+                    <span>MY PROGRESS</span>
+                    <h2>Today's overview</h2>
+                </div>
+
+                <h2 id="progressPercentage">0%</h2>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressBar"></div>
+            </div>
+
+            <p id="progressMessage">
+                Start completing my habits to see my progress.
+            </p>
+
+        </section>
+
+
+        <section class="habits-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>STAY CONSISTENT</span>
+                    <h2>My daily habits</h2>
+                </div>
+
+                <button class="add-habit-btn" id="openHabitForm">
+                    <i class='bx bx-plus'></i>
+                    Add habit
+                </button>
+
+            </div>
+
+
+            <!-- ADD HABIT FORM -->
+            <form id="habitForm" class="habit-form hidden">
+
+                <h3>Add a new habit</h3>
+
+                <input
+                    type="text"
+                    id="habitName"
+                    placeholder="Enter habit name..."
+                    required
+                >
+
+                <select id="habitCategory">
+                    <option value="Personal">Personal</option>
+                    <option value="Health">Health</option>
+                    <option value="Learning">Learning</option>
+                    <option value="Productivity">Productivity</option>
+                </select>
+
+                <div class="form-buttons">
+
+                    <button type="submit" class="primary-btn">
+                        Save habit
+                    </button>
+
+                    <button type="button" id="cancelHabit"
+                            class="secondary-btn">
+                        Cancel
+                    </button>
+
+                </div>
+
+            </form>
+
+
+         
+            <div id="habitList" class="habit-list">
+
+            </div>
+
+        </section>
+
+
+        <section class="weekly-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>MY CONSISTENCY</span>
+                    <h2>This week's activity</h2>
+                </div>
+
+                <i class='bx bx-calendar-check weekly-icon'></i>
+
+            </div>
+
+            <div id="weeklyCalendar" class="weekly-calendar">
+
+
+            </div>
+
+        </section>
+
+
+        <section class="goals-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span>SMALL WINS</span>
+                    <h2>My daily goals</h2>
+                </div>
+
+            </div>
+
+            <form id="goalForm" class="goal-form">
+
+                <input
+                    type="text"
+                    id="goalInput"
+                    placeholder="What do you want to accomplish?"
+                    required
+                >
+
+                <button type="submit" aria-label="Add goal">
+                    <i class='bx bx-plus'></i>
+                </button>
+
+            </form>
+
+            <div id="goalList" class="goal-list">
+
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <p>© 2026 T by Tee.</p>
+
+            <span>Little steps. Big changes.</span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

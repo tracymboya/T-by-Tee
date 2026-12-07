@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Sober Era | T by Tee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
+</head>
+
+<body class="sobriety-page">
+
+    <header class="header">
+        <a href="index.html" class="logo">T by <span>Tee.</span></a>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="habits.html">Habits</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="sobriety.html" class="active">Sobriety</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+
+    <main class="sober-container">
+
+        <section class="sober-hero">
+
+            <div class="sober-hero-content">
+                <span class="sober-eyebrow">
+                    <i class='bx bx-moon'></i>
+                    A PERSONAL JOURNEY
+                </span>
+
+                <h1>THE SOBER <span>ERA.</span></h1>
+
+                <p class="sober-intro">
+                    Becoming someone I can be proud of, one day at a time.
+                    No pressure. No perfection. Just progress.
+                </p>
+
+                <div class="sober-start-date">
+                    <i class='bx bx-calendar-heart'></i>
+                    My new beginning: <strong>6 December 2026</strong>
+                </div>
+            </div>
+
+            <div class="sober-orbit">
+                <div class="orbit-ring orbit-one"></div>
+                <div class="orbit-ring orbit-two"></div>
+
+                <div class="orbit-center">
+                    <i class='bx bx-leaf'></i>
+                    <span>CHOOSING</span>
+                    <strong>ME</strong>
+                </div>
+
+                <span class="orbit-star star-one">✦</span>
+                <span class="orbit-star star-two">✧</span>
+                <span class="orbit-star star-three">✦</span>
+            </div>
+
+        </section>
+
+        <section class="sober-counter-card">
+
+            <div class="counter-top">
+                <div>
+                    <span class="sober-label">My SOBRIETY JOURNEY</span>
+                    <h2>Every day counts.</h2>
+                </div>
+
+                <span class="live-indicator">
+                    <span></span> IN PROGRESS
+                </span>
+            </div>
+
+            <div class="counter-main">
+                <div class="counter-number">
+                    <strong id="soberDays">1</strong>
+                    <span id="dayLabel">DAY</span>
+                </div>
+
+                <div class="counter-message">
+                    <h3 id="soberMessage">A fresh beginning.</h3>
+                    <p id="soberSubMessage">
+                        Today I am choosing a different path.
+                    </p>
+                </div>
+            </div>
+
+            <div class="counter-footer">
+                <div>
+                    <i class='bx bx-calendar'></i>
+                    <span>Started <strong id="startDateDisplay">6 Dec 2026</strong></span>
+                </div>
+
+                <div>
+                    <i class='bx bx-trophy'></i>
+                    <span>Best streak <strong id="bestStreak">0 days</strong></span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="sober-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">SMALL WINS, BIG CHANGE</span>
+                    <h2>My milestones.</h2>
+                </div>
+
+                <span class="section-symbol">✧</span>
+            </div>
+
+            <div class="milestone-grid">
+
+                <div class="milestone-card" data-milestone="1">
+                    <span class="milestone-icon"><i class='bx bx-sun'></i></span>
+                    <strong>24 hours</strong>
+                    <small>The first step</small>
+                    <span class="milestone-status">UP NEXT</span>
+                </div>
+
+                <div class="milestone-card" data-milestone="3">
+                    <span class="milestone-icon"><i class='bx bx-flower'></i></span>
+                    <strong>3 days</strong>
+                    <small>Keep showing up</small>
+                    <span class="milestone-status">LOCKED</span>
+                </div>
+
+                <div class="milestone-card" data-milestone="7">
+                    <span class="milestone-icon"><i class='bx bx-star'></i></span>
+                    <strong>7 days</strong>
+                    <small>One whole week</small>
+                    <span class="milestone-status">LOCKED</span>
+                </div>
+
+                <div class="milestone-card" data-milestone="14">
+                    <span class="milestone-icon"><i class='bx bx-crown'></i></span>
+                    <strong>14 days</strong>
+                    <small>Two weeks of progress</small>
+                    <span class="milestone-status">LOCKED</span>
+                </div>
+
+                <div class="milestone-card" data-milestone="30">
+                    <span class="milestone-icon"><i class='bx bx-medal'></i></span>
+                    <strong>30 days</strong>
+                    <small>A month of choosing me</small>
+                    <span class="milestone-status">LOCKED</span>
+                </div>
+
+                <div class="milestone-card" data-milestone="90">
+                    <span class="milestone-icon"><i class='bx bx-diamond'></i></span>
+                    <strong>90 days</strong>
+                    <small>A powerful milestone</small>
+                    <span class="milestone-status">LOCKED</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="sober-section checkin-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">BE HONEST</span>
+                    <h2>How are you today?</h2>
+                </div>
+            </div>
+
+            <div class="checkin-card">
+
+                <p class="checkin-question">
+                    What does today feel like?
+                </p>
+
+                <div class="mood-options">
+
+                    <button class="mood-button" data-mood="Good">
+                        <span>😊</span>
+                        <small>Good</small>
+                    </button>
+
+                    <button class="mood-button" data-mood="Okay">
+                        <span>😐</span>
+                        <small>Okay</small>
+                    </button>
+
+                    <button class="mood-button" data-mood="Anxious">
+                        <span>😟</span>
+                        <small>Anxious</small>
+                    </button>
+
+                    <button class="mood-button" data-mood="Cravings">
+                        <span>🌪️</span>
+                        <small>Cravings</small>
+                    </button>
+
+                    <button class="mood-button" data-mood="Difficult">
+                        <span>🥺</span>
+                        <small>Difficult</small>
+                    </button>
+
+                </div>
+
+                <label for="dailyReflection">A few words about today</label>
+
+                <textarea
+                    id="dailyReflection"
+                    rows="4"
+                    placeholder="What happened today? What are you feeling? What are you proud of?"></textarea>
+
+                <button class="sober-primary-button" id="saveCheckin">
+                    Save today's check-in
+                    <i class='bx bx-check-circle'></i>
+                </button>
+
+                <p class="save-feedback" id="checkinFeedback"></p>
+
+            </div>
+
+        </section>
+
+
+        <section class="sober-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">WHEN THE URGE SHOWS UP</span>
+                    <h2>Ride the wave.</h2>
+                </div>
+            </div>
+
+            <div class="craving-card">
+
+                <div class="craving-icon">
+                    <i class='bx bx-wind'></i>
+                </div>
+
+                <div class="craving-content">
+                    <h3>A craving is a feeling, not an instruction.</h3>
+
+                    <p>
+                        I do not have to act on every urge.
+                        I'll give myself a little space before making a decision.
+                    </p>
+
+                    <div class="craving-tips">
+                        <span><i class='bx bx-check'></i> Drink some water</span>
+                        <span><i class='bx bx-check'></i> Take a short walk</span>
+                        <span><i class='bx bx-check'></i> Change my environment</span>
+                        <span><i class='bx bx-check'></i> Call someone I trust</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="sober-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">WHY I STARTED</span>
+                    <h2>My reasons.</h2>
+                </div>
+            </div>
+
+            <div class="reasons-card">
+
+                <div class="reason-decoration">“</div>
+
+                <h3>I am doing this for...</h3>
+
+                <textarea
+                    id="myReasons"
+                    rows="5"
+                    placeholder="My health, my peace, my future, my money, my clarity... Write your own reasons here."></textarea>
+
+                <button class="sober-outline-button" id="saveReasons">
+                    Save my reasons
+                    <i class='bx bx-save'></i>
+                </button>
+
+                <p class="save-feedback" id="reasonsFeedback"></p>
+
+            </div>
+
+        </section>
+
+
+        <section class="sober-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">NO JUDGEMENT. JUST HONESTY.</span>
+                    <h2>My private journal.</h2>
+                </div>
+            </div>
+
+            <div class="journal-card">
+
+                <div class="journal-date">
+                    <i class='bx bx-edit-alt'></i>
+                    <span id="journalDate">Today's entry</span>
+                </div>
+
+                <label for="journalEntry">Write whatever is on my mind.</label>
+
+                <textarea
+                    id="journalEntry"
+                    rows="6"
+                    placeholder="The good, the bad, the cravings, the little victories... This space is yours."></textarea>
+
+                <button class="sober-primary-button" id="saveJournal">
+                    Save journal entry
+                    <i class='bx bx-book-heart'></i>
+                </button>
+
+                <div class="journal-history">
+                    <h3>Previous entries</h3>
+                    <div id="journalHistory">
+                        <p class="empty-message">My saved entries will appear here.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="sober-section">
+
+            <div class="sober-section-heading">
+                <div>
+                    <span class="sober-label">SHOWING UP FOR MYSELF</span>
+                    <h2>This week's check-ins.</h2>
+                </div>
+            </div>
+
+            <div class="week-card" id="weekProgress">
+
+            </div>
+
+        </section>
+
+
+        <section class="restart-card">
+
+            <div>
+                <span class="sober-label">A GENTLE REMINDER</span>
+                <h2>Progress is not perfection.</h2>
+
+                <p>
+                    If I slip,I'll be honest with myself. A difficult day
+                    does not erase every good decision I've made.
+                    Learn from it, seek support and keep moving forward.
+                </p>
+            </div>
+
+            <button class="sober-outline-button" id="recordSlip">
+                Record a slip
+                <i class='bx bx-refresh'></i>
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER MESSAGE -->
+        <div class="sober-affirmation">
+            <span>✧</span>
+
+            <h2>
+                "I am allowed to become<br>
+                someone new."
+            </h2>
+
+            <p>One day. One choice. One version of me at a time.</p>
+        </div>
+
+
+        <p class="privacy-note">
+           My journal and progress are saved in this browser on this device.
+            They are not a secure private account.
+        </p>
+
+    </main>
+
+
+    <footer class="footer">
+        <p>© 2026 T by Tee. Made with intention.</p>
+        <span>Choosing me, every day.</span>
+    </footer>
+
+
+    <script src="sobriety.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | T by Tee</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">T by <span>Tee.</span></a>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="habits.html">Habits</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="sobriety.html">Sobriety</a>
+        <a href="about.html">About</a>
+        
+    </nav>
+</header>
+
+
+<section class="gallery-section">
+
+    <div class="gallery-heading">
+        <span class="section-label">MY PERSONAL COLLECTION</span>
+
+        <h1>Moments <span>in Frames.</span></h1>
+
+        <p>
+            Little pieces of life, captured moments, personal style,
+            and memories worth keeping.
+        </p>
+    </div>
+
+
+    <div class="glass-feature">
+
+        <div class="glass-text">
+            <span class="section-label">A SPECIAL MEMORY</span>
+
+            <h2>The Broken <span>Glass.</span></h2>
+
+            <p>
+                Some words stay with you long after they are written.
+                This one holds a special place in my collection.
+            </p>
+
+            <button class="glass-button" id="openGlass">
+                Read the poem <i class='bx bx-right-arrow-alt'></i>
+            </button>
+        </div>
+
+        <div class="glass-image" id="glassImage">
+            <img src="t1.jpeg" alt="The Broken Glass poem">
+
+            <div class="glass-overlay">
+                <i class='bx bx-expand-alt'></i>
+                <span>Touch to open</span>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="gallery-subheading">
+        <div>
+            <span class="section-label">THE COLLECTION</span>
+            <h2>Through My <span>Lens</span></h2>
+        </div>
+    </div>
+
+
+    <div class="photo-grid">
+
+        <div class="photo-card"
+             data-image="t1.jpeg"
+             data-title="The Broken Glass">
+            <div class="photo-frame">
+                <img src="t1.jpeg" alt="The Broken Glass poem">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>The Broken Glass</h3>
+                <p>written by Becky but carrying pieces of my own heart.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t2.jpg"
+             data-title="Growing Something Good">
+            <div class="photo-frame">
+                <img src="t2.jpg" alt="Planting a tree at KWS">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>Growing Something Good</h3>
+                <p>A KWS Environmental Day moment, planting a tree and giving back to nature.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t3.jpg"
+             data-title="A Walk Through History">
+            <div class="photo-frame">
+                <img src="t3.jpg" alt="Exploring an exhibit at KWS">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>A Walk Through History</h3>
+                <p>Exploring fascinating historical displays and exhibits at KWS.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t4.jpg"
+             data-title="The Little Details">
+            <div class="photo-frame">
+                <img src="t4.jpg" alt="Casual outfit">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>The Little Details</h3>
+                <p>A casual outfit moment where the clothes and shoes do the talking.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t5.jpg"
+             data-title="Everyday Style">
+            <div class="photo-frame">
+                <img src="t5.jpg" alt="Casual personal style">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>Everyday Style</h3>
+                <p>Another relaxed look.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t6.jpg"
+             data-title="A Full Look">
+            <div class="photo-frame">
+                <img src="t6.jpg" alt="Full outfit">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>A Full Look</h3>
+                <p>Complete outfit,I love it.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t7.jpg"
+             data-title="A Moment to Keep">
+            <div class="photo-frame">
+                <img src="t7.jpg" alt="Personal photograph">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>Loc'd</h3>
+                <p>A little snapshot of my best decision September,2025.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t8.jpg"
+             data-title="Through My Lens">
+            <div class="photo-frame">
+                <img src="t8.jpg" alt="Personal photograph">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>Through My Lens</h3>
+                <p>Another captured moment, preserved just as it happened.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t9.jpg"
+             data-title="The Memories">
+            <div class="photo-frame">
+                <img src="t9.jpg" alt="Personal photograph">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>The Memories</h3>
+                <p>Some moments are too special to leave behind.</p>
+            </div>
+        </div>
+
+
+        <div class="photo-card"
+             data-image="t10.jpg"
+             data-title="A Little Piece of Me">
+            <div class="photo-frame">
+                <img src="t10.jpg" alt="Personal photograph">
+                <div class="photo-hover">
+                    <i class='bx bx-expand-alt'></i>
+                </div>
+            </div>
+            <div class="photo-info">
+                <h3>A Little Piece of Me</h3>
+                <p>Kamata kiss.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="special-gallery">
+
+        <div class="gallery-subheading">
+            <div>
+                <span class="section-label">LITTLE FAVOURITES</span>
+                <h2>My Favourite <span>People.</span></h2>
+            </div>
+        </div>
+
+        <p class="special-gallery-intro">
+            A few more moments I love.
+        </p>
+
+        <div class="family-photo-grid">
+
+            <div class="photo-card family-photo-card"
+                 data-image="t11.jpg"
+                 data-title="T11">
+                <div class="photo-frame">
+                    <img src="t11.jpg" alt="Photograph">
+                    <div class="photo-hover">
+                        <i class='bx bx-expand-alt'></i>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="photo-card family-photo-card"
+            >
+                <div class="photo-frame">
+                    <img src="t12.jpg" alt="Photograph">
+                    <div class="photo-hover">
+                        <i class='bx bx-expand-alt'></i>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="photo-card family-photo-card">
+                <div class="photo-frame">
+                    <img src="t13.jpg" alt="Photograph">
+                    <div class="photo-hover">
+                        <i class='bx bx-expand-alt'></i>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="photo-card family-photo-card"
+           >
+                <div class="photo-frame">
+                    <img src="t14.jpg" alt="Photograph">
+                    <div class="photo-hover">
+                        <i class='bx bx-expand-alt'></i>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="photo-card family-photo-card"
+                 >
+                <div class="photo-frame">
+                    <img src="t15.jpg" alt="Photograph">
+                    <div class="photo-hover">
+                        <i class='bx bx-expand-alt'></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<div class="photo-modal" id="photoModal">
+
+    <button class="modal-close" id="closePhoto" aria-label="Close photo">
+        <i class='bx bx-x'></i>
+    </button>
+
+    <div class="photo-modal-content">
+        <img src="" alt="Expanded photograph" id="modalImage">
+        <h3 id="modalTitle"></h3>
+    </div>
+
+</div>
+
+
+<div class="glass-modal" id="glassModal">
+
+    <button class="modal-close" id="closeGlass" aria-label="Close poem">
+        <i class='bx bx-x'></i>
+    </button>
+
+    <div class="glass-poem" id="glassPoem">
+
+        <span class="section-label">A PIECE OF WRITING</span>
+
+        <h2>The Broken Glass</h2>
+
+        <p>
+            A poem written by Becky, kept here as a special memory.
+        </p>
+
+        <p class="poem-instruction">
+            Touch the glass to see it shatter.
+        </p>
+
+    </div>
+
+</div>
+
+
+<footer class="footer">
+    <p>© 2026 T by Tee. Made with intention.</p>
+    <span>Every picture tells a little story.</span>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
